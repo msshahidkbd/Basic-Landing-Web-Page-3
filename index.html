@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Landing Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="#" class="logo">MyBrand</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbar">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navbar" id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+
+                <form class="search-form" action="#" method="get">
+                    <input class="search-input" type="text" name="q" placeholder="Search here..." aria-label="Search">
+                    <button class="btn" type="submit">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Build Your First Landing Page Fast</h1>
+            <p>
+                This starter layout includes a clean logo area, responsive navbar, search box with button, and a mobile menu so you can begin quickly.
+            </p>
+            <form class="hero-search" action="#" method="get">
+                <input class="search-input" type="text" placeholder="What are you looking for?">
+                <button class="btn" type="submit">Get Started</button>
+            </form>
+        </section>
+
+        <section class="feature-grid">
+            <article class="feature">
+                <h3>Responsive Design</h3>
+                <p>Your page adjusts smoothly on desktop, tablet, and mobile screens.</p>
+            </article>
+            <article class="feature">
+                <h3>Simple Navigation</h3>
+                <p>Users can quickly find key pages using a clear top navigation bar.</p>
+            </article>
+            <article class="feature">
+                <h3>Search Ready</h3>
+                <p>Search box and call-to-action button are built in and ready to style further.</p>
+            </article>
+            <article class="feature">
+                <h3>Fast Performance</h3>
+                <p>Lightweight structure helps your page load quickly and feel smooth for visitors.</p>
+            </article>
+            <article class="feature">
+                <h3>Easy Customization</h3>
+                <p>Update colors, text, and sections in minutes to match your own brand identity.</p>
+            </article>
+            <article class="feature">
+                <h3>Mobile Friendly Menu</h3>
+                <p>Hamburger menu keeps navigation clean and usable on smaller screens.</p>
+            </article>
+        </section>
+
+        <section class="article-list">
+            <article class="article-card">
+                <h3>Why Landing Pages Matter</h3>
+                <p>A focused landing page helps visitors quickly understand your offer without distractions. It improves clarity, builds trust, and increases the chance of user action.</p>
+                <p>By keeping a clean visual hierarchy, users can move from headline to description and then to your call-to-action in a natural sequence.</p>
+                <p>Even a simple structure like this can perform very well when the message is clear and the design remains responsive.</p>
+            </article>
+            <article class="article-card">
+                <h3>Design Tips for Better Conversion</h3>
+                <p>Use consistent spacing, readable font sizes, and one primary action per section. These small improvements make the experience feel polished and easier to navigate.</p>
+                <p>Try to keep your color palette limited to a few tones so important elements like buttons and links stand out clearly.</p>
+                <p>On mobile, prioritize simplicity and tap-friendly controls so users can complete actions quickly.</p>
+            </article>
+            <article class="article-card">
+                <h3>Content Strategy for Growth</h3>
+                <p>Write short, benefit-focused paragraphs that explain what users gain from your product or service. Avoid overly technical wording in the hero section.</p>
+                <p>Add supportive article blocks like these to provide extra context, examples, or FAQs for users who want to read more before deciding.</p>
+                <p>As your project grows, you can turn each section into a dynamic component connected to real data.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <p>&copy; 2026 MyBrand. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Support</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <button id="goTopBtn" class="go-top-btn" aria-label="Go to top">
+        <svg class="go-top-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 5l7 7-1.4 1.4L13 8.8V19h-2V8.8L6.4 13.4 5 12l7-7z"></path>
+        </svg>
+        <span class="go-top-tooltip" aria-hidden="true">Back to top</span>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>
